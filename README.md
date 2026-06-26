@@ -281,4 +281,4 @@ CancelledState --|> BookingState
 
 ## 👨‍💻 Author
 
-Aditya Jakkula — [github.com/Adityajakkula7](https://github.com/Adityajakkula7)
+Pavan Jammula — [github.com/Pavaniiita](https://github.com/Pavaniiita)
